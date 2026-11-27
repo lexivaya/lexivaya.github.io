@@ -29,7 +29,7 @@
 <main>
 <a class="back" href="./">← Lexivaya</a>
 <h1>Lexivaya Gizlilik Politikası</h1>
-<p><b>Son güncelleme:</b> 16 Kasım 2026</p>
+<p><b>Son güncelleme:</b> 27 Kasım 2026</p>
 
 <p>Bu gizlilik politikası, <b>Lexivaya</b> ("Uygulama", "biz") mobil uygulamasının (Android ve iOS) kişisel verileri nasıl topladığını,
 kullandığını ve koruduğunu açıklar. Uygulamayı kullanarak bu politikayı kabul etmiş olursunuz.</p>
@@ -66,12 +66,28 @@ Giriş yapmadan da oyunu oynayabilirsiniz.</p>
 <p>Bu veriler Apple tarafından saklanır ve işlenir; biz Apple Kimliğinizin e-posta adresine veya şifresine erişmeyiz.
 Game Center'a giriş yapmadan da oyunu oynayabilirsiniz.</p>
 
-<h3>d) Üçüncü taraf hizmetler</h3>
+<h3>d) Kullanım istatistikleri (Firebase Analytics, Android)</h3>
+<p>Oyunu iyileştirmek için Android uygulamasında Google'ın <b>Firebase Analytics</b> hizmetini kullanıyoruz. Bu hizmet,
+kimliğinizi belirtmeyen kullanım istatistikleri toplar:</p>
+<ul>
+  <li><b>Oyun olayları:</b> Hangi bölüme başlandığı ve bölümün kaç yıldızla, kaç joker ve kaç yanlış denemeyle bitirildiği,
+      hangi jokerin kullanıldığı, açılan ekranlar, ilk açılış ve oturum süresi.</li>
+  <li><b>Cihaz ve uygulama bilgisi:</b> Uygulama örneği kimliği (uygulamaya özel rastgele bir kimlik), cihaz modeli,
+      işletim sistemi ve uygulama sürümü, dil, IP adresinden çıkarılan yaklaşık konum (ülke/şehir düzeyinde).</li>
+</ul>
+<p>Bu bilgiler adınızla, e-posta adresinizle veya Google hesabınızla ilişkilendirilmez ve yalnızca toplu raporlar
+(ör. "kaç oyuncu 10. bölümü bitirdi") için kullanılır. Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de gösterilen
+izin penceresinde cihazda bilgi saklamaya izin vermezseniz Firebase Analytics bu verileri saklamaz; verdiğiniz izni
+uygulamanın <b>Ayarlar</b> bölümündeki gizlilik seçeneklerinden istediğiniz zaman değiştirebilirsiniz.
+Ayrıntılar: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></p>
+
+<h3>e) Üçüncü taraf hizmetler</h3>
 <div class="table-wrap">
 <table>
   <tr><th>Hizmet</th><th>Amaç</th><th>Toplayabileceği veri</th></tr>
   <tr><td><b>Google Play Games Hizmetleri</b></td><td>Giriş, sıralama, bulut kaydı</td><td>Oyuncu kimliği, oyuncu adı, oyun ilerlemesi, XP puanı</td></tr>
   <tr><td><b>Apple Game Center</b> (iOS)</td><td>Sıralama</td><td>Game Center oyuncu kimliği, takma ad, XP puanı</td></tr>
+  <tr><td><b>Google Firebase Analytics</b> (Android)</td><td>Kullanım istatistikleri, uygulamayı iyileştirme</td><td>Uygulama örneği kimliği, oyun olayları (bölüm, yıldız, joker kullanımı, ekranlar), cihaz bilgisi, yaklaşık konum (IP tabanlı)</td></tr>
   <tr><td><b>Google AdMob</b></td><td>Reklam gösterimi</td><td>Reklam kimliği (Android Advertising ID; iOS'ta yalnızca izin verirseniz IDFA), cihaz bilgisi, yaklaşık konum (IP tabanlı), tanılama verileri</td></tr>
   <tr><td><b>Google Play Billing</b> (Android)</td><td>Uygulama içi satın alma</td><td>Satın alma işlemi bilgisi (ödeme bilgileriniz bize ulaşmaz, Google işler)</td></tr>
   <tr><td><b>Apple App Store / StoreKit</b> (iOS)</td><td>Uygulama içi satın alma</td><td>Satın alma işlemi bilgisi (ödeme bilgileriniz bize ulaşmaz, Apple işler)</td></tr>
@@ -86,6 +102,7 @@ Game Center'a giriş yapmadan da oyunu oynayabilirsiniz.</p>
   <li>Reklam göstermek ve (izin verdiyseniz) ilgi alanlarınıza göre kişiselleştirmek</li>
   <li>Uygulama içi satın almaları işlemek</li>
   <li>Kelimelerin telaffuzunu sağlamak</li>
+  <li>Oyuncuların nerede zorlandığını görerek bölümleri ve oyun dengesini iyileştirmek (kullanım istatistikleri)</li>
 </ul>
 <p>Verilerinizi <b>satmıyoruz</b> ve yukarıdaki hizmetler dışında üçüncü taraflarla paylaşmıyoruz.</p>
 
@@ -109,7 +126,7 @@ geri yükleyebilirsiniz.</p>
 
 <h2>5. İzinler</h2>
 <ul>
-  <li><b>İnternet (INTERNET):</b> Telaffuz kayıtlarını indirmek, reklam göstermek, Google Play Games ve satın almalar için.</li>
+  <li><b>İnternet (INTERNET):</b> Telaffuz kayıtlarını indirmek, reklam göstermek, kullanım istatistiklerini göndermek, Google Play Games ve satın almalar için.</li>
   <li><b>Reklam Kimliği (AD_ID, Android):</b> Reklam gösterimi için.</li>
   <li><b>İzleme izni (iOS, App Tracking Transparency):</b> Uygulama izin isterse, reklam kimliğinize (IDFA) erişim yalnızca
       onay vermenizle mümkündür; vermezseniz uygulama aynı şekilde çalışır.</li>
