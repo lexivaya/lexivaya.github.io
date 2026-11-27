@@ -29,14 +29,15 @@
 <main>
 <a class="back" href="./">← Lexivaya</a>
 <h1>Lexivaya Gizlilik Politikası</h1>
-<p><b>Son güncelleme:</b> 27 Kasım 2026</p>
+<p><b>Son güncelleme:</b> 28 Kasım 2026</p>
 
 <p>Bu gizlilik politikası, <b>Lexivaya</b> ("Uygulama", "biz") mobil uygulamasının (Android ve iOS) kişisel verileri nasıl topladığını,
 kullandığını ve koruduğunu açıklar. Uygulamayı kullanarak bu politikayı kabul etmiş olursunuz.</p>
 <p class="note"><b>İletişim:</b> Gizlilikle ilgili her soru için: <a href="mailto:destek.lexivaya@gmail.com">destek.lexivaya@gmail.com</a></p>
 
 <h2>1. Topladığımız Bilgiler</h2>
-<p><b>Kendi sunucularımızda kişisel veri toplamıyoruz.</b> Lexivaya'yı kullanmak için bizde hesap oluşturmanız gerekmez.</p>
+<p><b>Kendi sunucularımız yoktur.</b> Lexivaya'yı kullanmak için bizde hesap oluşturmanız gerekmez. Ortak skor tablosu
+ve kullanım istatistikleri için Google'ın Firebase hizmetlerini kullanıyoruz (aşağıda).</p>
 
 <h3>a) Cihazınızda yerel olarak saklanan veriler</h3>
 <ul>
@@ -66,7 +67,21 @@ Giriş yapmadan da oyunu oynayabilirsiniz.</p>
 <p>Bu veriler Apple tarafından saklanır ve işlenir; biz Apple Kimliğinizin e-posta adresine veya şifresine erişmeyiz.
 Game Center'a giriş yapmadan da oyunu oynayabilirsiniz.</p>
 
-<h3>d) Kullanım istatistikleri (Firebase Analytics, Android)</h3>
+<h3>d) Ortak skor tablosu (Android ve iOS)</h3>
+<p>Uygulamadaki skor tablosu, Android ve iPhone oyuncularını tek bir listede gösterir. Bunun için uygulama sizden
+hiçbir bilgi istemeden, arka planda Google'ın <b>Firebase Authentication</b> hizmetiyle <b>anonim</b> bir kimlik oluşturur
+(e-posta, telefon veya Google/Apple hesabı kullanılmaz). Bu kimlikle Google'ın <b>Cloud Firestore</b> veritabanında
+(Frankfurt, Almanya) sizin için tek bir satır tutulur:</p>
+<ul>
+  <li><b>Oyun içi adınız</b> (girmediyseniz "Oyuncu 1234" gibi bir ad) ve <b>avatarınız</b>,</li>
+  <li><b>Toplam XP puanınız</b> ve kullandığınız platform (Android veya iOS).</li>
+</ul>
+<p>Bu bilgiler skor tablosunda <b>diğer oyunculara görünür</b>; tüm oyuncular otomatik olarak listededir. Gerçek adınızı
+oyun içi ad olarak kullanmak zorunda değilsiniz; adınızı ve avatarınızı uygulamanın <b>Ayarlar</b> bölümünden istediğiniz
+zaman değiştirebilirsiniz. Skor tablosundaki satırınızın silinmesini isterseniz
+<a href="mailto:destek.lexivaya@gmail.com">destek.lexivaya@gmail.com</a> adresine yazın.</p>
+
+<h3>e) Kullanım istatistikleri (Firebase Analytics, Android)</h3>
 <p>Oyunu iyileştirmek için Android uygulamasında Google'ın <b>Firebase Analytics</b> hizmetini kullanıyoruz. Bu hizmet,
 kimliğinizi belirtmeyen kullanım istatistikleri toplar:</p>
 <ul>
@@ -81,12 +96,13 @@ izin penceresinde cihazda bilgi saklamaya izin vermezseniz Firebase Analytics bu
 uygulamanın <b>Ayarlar</b> bölümündeki gizlilik seçeneklerinden istediğiniz zaman değiştirebilirsiniz.
 Ayrıntılar: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></p>
 
-<h3>e) Üçüncü taraf hizmetler</h3>
+<h3>f) Üçüncü taraf hizmetler</h3>
 <div class="table-wrap">
 <table>
   <tr><th>Hizmet</th><th>Amaç</th><th>Toplayabileceği veri</th></tr>
   <tr><td><b>Google Play Games Hizmetleri</b></td><td>Giriş, sıralama, bulut kaydı</td><td>Oyuncu kimliği, oyuncu adı, oyun ilerlemesi, XP puanı</td></tr>
   <tr><td><b>Apple Game Center</b> (iOS)</td><td>Sıralama</td><td>Game Center oyuncu kimliği, takma ad, XP puanı</td></tr>
+  <tr><td><b>Google Firebase Authentication ve Cloud Firestore</b></td><td>Ortak skor tablosu (Android ve iOS)</td><td>Anonim kullanıcı kimliği, oyun içi ad, avatar, toplam XP puanı, platform</td></tr>
   <tr><td><b>Google Firebase Analytics</b> (Android)</td><td>Kullanım istatistikleri, uygulamayı iyileştirme</td><td>Uygulama örneği kimliği, oyun olayları (bölüm, yıldız, joker kullanımı, ekranlar), cihaz bilgisi, yaklaşık konum (IP tabanlı)</td></tr>
   <tr><td><b>Google AdMob</b></td><td>Reklam gösterimi</td><td>Reklam kimliği (Android Advertising ID; iOS'ta yalnızca izin verirseniz IDFA), cihaz bilgisi, yaklaşık konum (IP tabanlı), tanılama verileri</td></tr>
   <tr><td><b>Google Play Billing</b> (Android)</td><td>Uygulama içi satın alma</td><td>Satın alma işlemi bilgisi (ödeme bilgileriniz bize ulaşmaz, Google işler)</td></tr>
@@ -98,7 +114,7 @@ Ayrıntılar: <a href="https://firebase.google.com/support/privacy">firebase.goo
 <h2>2. Bilgilerin Kullanımı</h2>
 <ul>
   <li>Oyun ilerlemenizi kaydetmek ve (isteğe bağlı) buluta yedeklemek</li>
-  <li>Google Play Games veya Game Center ile XP sıralama tablosu</li>
+  <li>Android ve iPhone oyuncularının ortak XP sıralama tablosu (ayrıca Google Play Games veya Game Center sıralaması)</li>
   <li>Reklam göstermek ve (izin verdiyseniz) ilgi alanlarınıza göre kişiselleştirmek</li>
   <li>Uygulama içi satın almaları işlemek</li>
   <li>Kelimelerin telaffuzunu sağlamak</li>
@@ -126,7 +142,7 @@ geri yükleyebilirsiniz.</p>
 
 <h2>5. İzinler</h2>
 <ul>
-  <li><b>İnternet (INTERNET):</b> Telaffuz kayıtlarını indirmek, reklam göstermek, kullanım istatistiklerini göndermek, Google Play Games ve satın almalar için.</li>
+  <li><b>İnternet (INTERNET):</b> Telaffuz kayıtlarını indirmek, reklam göstermek, skor tablosu, kullanım istatistiklerini göndermek, Google Play Games ve satın almalar için.</li>
   <li><b>Reklam Kimliği (AD_ID, Android):</b> Reklam gösterimi için.</li>
   <li><b>İzleme izni (iOS, App Tracking Transparency):</b> Uygulama izin isterse, reklam kimliğinize (IDFA) erişim yalnızca
       onay vermenizle mümkündür; vermezseniz uygulama aynı şekilde çalışır.</li>
@@ -143,6 +159,9 @@ geri yükleyebilirsiniz.</p>
       <a href="https://myaccount.google.com/">Google Hesabınızdan</a> silebilirsiniz.</li>
   <li>Game Center verilerinizi (sıralama puanı) Apple Kimliği ayarlarınızdan yönetebilir veya
       <a href="https://privacy.apple.com/">privacy.apple.com</a> üzerinden silinmesini talep edebilirsiniz.</li>
+  <li>Ortak skor tablosundaki satırınızın (oyun içi ad, avatar, XP) silinmesi için
+      <a href="mailto:destek.lexivaya@gmail.com">destek.lexivaya@gmail.com</a> adresine yazın; uygulamadaki adınızı da
+      belirtin. Uygulamayı kaldırmak bu satırı silmez.</li>
   <li>Silme talepleriniz için <a href="mailto:destek.lexivaya@gmail.com">destek.lexivaya@gmail.com</a> adresine de yazabilirsiniz.</li>
 </ul>
 
